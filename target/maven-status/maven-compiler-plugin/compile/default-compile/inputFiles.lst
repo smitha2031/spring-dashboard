@@ -1,0 +1,6 @@
+/home/ec2-user/spring-dashboard/src/main/java/com/example/deploymentdashboard/DeploymentDashboardApplication.java
+/home/ec2-user/spring-dashboard/src/main/java/com/example/deploymentdashboard/controller/DeploymentController.java
+/home/ec2-user/spring-dashboard/src/main/java/com/example/deploymentdashboard/model/Deployment.java
+/home/ec2-user/spring-dashboard/src/main/java/com/example/deploymentdashboard/model/DeploymentPageResponse.java
+/home/ec2-user/spring-dashboard/src/main/java/com/example/deploymentdashboard/model/SummaryResponse.java
+/home/ec2-user/spring-dashboard/src/main/java/com/example/deploymentdashboard/service/DeploymentService.java
